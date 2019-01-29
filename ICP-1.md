@@ -22,4 +22,4 @@
 
 6. Tensor Flow
 
-[[https://github.com/TondiToday/CS5542/blob/master/TensorFlow.PNG]]
+[[https://github.com/TondiToday/CS5542/blob/master/Tensorflow.PNG]]
