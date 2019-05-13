@@ -1,1 +1,1 @@
-# Images can be found in Output folder
+# Images for our dataset can be found in Output folder
